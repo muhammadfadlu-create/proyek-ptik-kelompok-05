@@ -4,7 +4,7 @@ Praktikum Git Branching dan Kolaborasi Tim.
 
 
 
-\# Proyek Praktikum PTIK - Kelompok XX
+\# Proyek Praktikum PTIK - Kelompok 5
 
 
 
